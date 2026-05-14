@@ -2,4 +2,4 @@
 ## this is a sourcecode leak for t.me/mainsilent @Legacysilent grabber used by some arab kids
 ### This is 90% deobfuscated.
 
-- this is all for education purposes only
+I am not responsible for any damages this software may cause after being acquired. This software was made for personal education and sandbox testing.
